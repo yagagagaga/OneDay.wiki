@@ -31,6 +31,10 @@ todo
 
 todo
 
+## Further Goals
+
+We hope this OneDay can record all your private information, including your diary, time tracking, bills, fitness records and so on.
+
 ## Summary
 
 These are examples of just some of the work we will be focusing on in the next 6 to 12 months. We continuously tune the plan based on feedback and we will provide more detail in each of our monthly iteration plans. Please follow along and let us know what you think!
