@@ -33,7 +33,7 @@ todo
 
 ## Further Goals
 
-We hope this OneDay can record all your private information, including your diary, time tracking, bills, fitness records and so on.
+We hope this OneDay can record all your private information, including your diary, time tracking(with location), bills, fitness records and so on.
 
 ## Summary
 
